@@ -1,0 +1,43 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "ST-Link",
+            "cwd": "${workspaceFolder}",
+            "executable": "${command:cmake.launchTargetPath}",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "interface": "swd",
+            "showDevDebugOutput": "both",       
+            "configFiles": [
+                "${workspaceFolder}/debug_env/interface/stlink.cfg",
+                "${workspaceFolder}/debug_env/target/stm32f4x.cfg"
+            ],                 
+            "device": "STM32F407ZGT6",                
+            "serialNumber": "",                     
+            "gdbPath": "gdb-multiarch",
+            "runToEntryPoint": "main",              
+            "svdFile": "STM32_SVD/svd/STM32F40x.svd"    
+        },
+         {
+            "name": "CMSIS-DAP Debug",
+            "type": "cortex-debug",
+            "request": "launch",
+            "servertype": "openocd",
+            "serverpath": "/usr/bin/openocd",
+            "cwd": "${workspaceFolder}",
+            "executable": "${command:cmake.launchTargetPath}",
+            "device": "",
+            "svdFile": "STM32_SVD/svd/STM32F40x.svd",
+            "configFiles": [
+                "${workspaceFolder}/debug_env/interface/cmsis-dap.cfg",
+                "${workspaceFolder}/debug_env/target/stm32f4x.cfg"
+            ],
+            "runToEntryPoint": "main",
+            "armToolchainPath": "/usr/bin",
+            "gdbPath": "gdb-multiarch",
+            "showDevDebugOutput": "parsed", 
+        }
+    ]
+}

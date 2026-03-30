@@ -1,0 +1,118 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "shell",
+			"label": "Build Project",
+			"command": "cmake",
+			"args": [
+				"--build",
+				"${command:cmake.buildDirectory}",
+				"-j",
+				"20"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			}
+		},
+		{
+			"type": "shell",
+			"label": "Clean Project",
+			"command": "cmake",
+			"args": [
+				"--build",
+				"${command:cmake.buildDirectory}",
+				"--target",
+				"clean"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": []
+		},
+		{
+			"type": "shell",
+			"label": "ST_link Flash Firmware",
+			"command": "/usr/bin/openocd",
+			"args": [
+				"-f",
+				"${workspaceFolder}/debug_env/interface/stlink.cfg",
+				"-f",
+				"${workspaceFolder}/debug_env/target/stm32f4x.cfg",
+				"-c",
+				"program ${command:cmake.launchTargetDirectory}/${command:cmake.activeProjectName}.bin",
+				"verify reset exit",
+			],
+
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": []
+		},
+		{
+			"type": "shell",
+			"label": "DAP-LINK Flash Firmware",
+			"command": "/usr/bin/openocd",
+			"args": [
+				"-f",
+				"${workspaceFolder}/debug_env/interface/stlink.cfg",
+				"-f",
+				"${workspaceFolder}/debug_env/target/stm32f4x.cfg",
+				"-c",
+				"program ${command:cmake.launchTargetDirectory}/${command:cmake.activeProjectName}.bin",
+				"verify reset exit",
+			],
+
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": []
+		},
+		{
+			"type": "shell",
+			"label": "Linux: Reset Device",
+			"command": "openocd",
+			"args": [
+				"reset"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": []
+		},
+		{
+			"type": "shell",
+			"label": "Build Book",
+			"command": "mdbook",
+			"args": [
+				"build",
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [],
+		},
+		{
+			"type": "shell",
+			"label": "Serve Book",
+			"command": "mdbook",
+			"args": [
+				"serve",
+				"--open",
+				"--port",
+				"8000"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}"
+			},
+			"problemMatcher": [],
+		}
+	]
+}
