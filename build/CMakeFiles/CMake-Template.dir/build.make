@@ -83,9 +83,65 @@ CMakeFiles/CMake-Template.dir/Application/Src/main.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Application/Src/main.c.s"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Application/Src/main.c -o CMakeFiles/CMake-Template.dir/Application/Src/main.c.s
 
+CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Application/Src/freertos_task.c
+CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building C object CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj -MF CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj.d -o CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Application/Src/freertos_task.c
+
+CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/Application/Src/freertos_task.c > CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.i
+
+CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Application/Src/freertos_task.c -o CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.s
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj: /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/syscalls.c
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj -MF CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj.d -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/syscalls.c
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/syscalls.c > CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.i
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/syscalls.c -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.s
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj: /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_led.c
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj -MF CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj.d -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_led.c
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_led.c > CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.i
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_led.c -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.s
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj: /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_easylog.c
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj -MF CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj.d -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_easylog.c
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_easylog.c > CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.i
+
+CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Src/bsp_easylog.c -o CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.s
+
 CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj: /home/wang/RTOS_Test/RTOS_Test1/Core/startup_stm32f407xx.s
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building ASM object CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building ASM object CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(ASM_DEFINES) $(ASM_INCLUDES) $(ASM_FLAGS) -o CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj -c /home/wang/RTOS_Test/RTOS_Test1/Core/startup_stm32f407xx.s
 
 CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.i: cmake_force
@@ -99,7 +155,7 @@ CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.s: cmake_force
 CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Core/Src/stm32f4xx_it.c
 CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building C object CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj -MF CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj.d -o CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Core/Src/stm32f4xx_it.c
 
 CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.i: cmake_force
@@ -110,10 +166,38 @@ CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.s"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Core/Src/stm32f4xx_it.c -o CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.s
 
+CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Core/Src/usart.c
+CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj -MF CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj.d -o CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Core/Src/usart.c
+
+CMakeFiles/CMake-Template.dir/Core/Src/usart.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/Core/Src/usart.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/Core/Src/usart.c > CMakeFiles/CMake-Template.dir/Core/Src/usart.c.i
+
+CMakeFiles/CMake-Template.dir/Core/Src/usart.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Core/Src/usart.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Core/Src/usart.c -o CMakeFiles/CMake-Template.dir/Core/Src/usart.c.s
+
+CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Core/Src/gpio.c
+CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj -MF CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj.d -o CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Core/Src/gpio.c
+
+CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/Core/Src/gpio.c > CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.i
+
+CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Core/Src/gpio.c -o CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.s
+
 CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Core/system_stm32f4xx.c
 CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building C object CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj -MF CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj.d -o CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Core/system_stm32f4xx.c
 
 CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.i: cmake_force
@@ -127,7 +211,7 @@ CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.s: cmake_force
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.i: cmake_force
@@ -141,7 +225,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.i: cmake_force
@@ -155,7 +239,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.i: cmake_force
@@ -169,7 +253,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec.c.i: cmake_force
@@ -183,7 +267,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cec
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.i: cmake_force
@@ -197,7 +281,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cor
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc.c.i: cmake_force
@@ -211,7 +295,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_crc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.i: cmake_force
@@ -225,7 +309,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.i: cmake_force
@@ -239,7 +323,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth.c.i: cmake_force
@@ -253,7 +337,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_eth
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.i: cmake_force
@@ -267,7 +351,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_ext
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.i: cmake_force
@@ -281,7 +365,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_fla
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.i: cmake_force
@@ -295,7 +379,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_fla
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.i: cmake_force
@@ -309,7 +393,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_fla
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.i: cmake_force
@@ -323,7 +407,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpi
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c_ex.c.i: cmake_force
@@ -337,7 +421,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c.c.i: cmake_force
@@ -351,7 +435,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_i2c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwdg.c.i: cmake_force
@@ -365,7 +449,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_iwd
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.i: cmake_force
@@ -379,7 +463,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.i: cmake_force
@@ -393,7 +477,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qspi.c.i: cmake_force
@@ -407,7 +491,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_qsp
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.i: cmake_force
@@ -421,7 +505,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.i: cmake_force
@@ -435,7 +519,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng.c.i: cmake_force
@@ -449,7 +533,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rng
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc_ex.c.i: cmake_force
@@ -463,7 +547,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc.c.i: cmake_force
@@ -477,7 +561,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rtc
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai_ex.c.i: cmake_force
@@ -491,7 +575,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai.c.i: cmake_force
@@ -505,7 +589,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_sai
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi.c.i: cmake_force
@@ -519,7 +603,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_spi
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.i: cmake_force
@@ -533,7 +617,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.i: cmake_force
@@ -547,7 +631,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.i: cmake_force
@@ -561,7 +645,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uar
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.i: cmake_force
@@ -575,7 +659,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usa
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.i: cmake_force
@@ -589,7 +673,7 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwd
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj: CMakeFiles/CMake-Template.dir/flags.make
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj: /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building C object CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj -MF CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj.d -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
 
 CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.i: cmake_force
@@ -600,11 +684,199 @@ CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.s
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.s"
 	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c -o CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.s
 
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/event_groups.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/event_groups.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/event_groups.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/event_groups.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/list.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/list.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/list.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/list.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/queue.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/queue.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/queue.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/queue.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/stream_buffer.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/stream_buffer.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/stream_buffer.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/stream_buffer.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/tasks.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/tasks.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/tasks.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/tasks.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/timers.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/timers.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/timers.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/timers.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c > CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c -o CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/port/elog_port.c
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/port/elog_port.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/port/elog_port.c > CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/port/elog_port.c -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_async.c
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_async.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_async.c > CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_async.c -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_buf.c
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_buf.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_buf.c > CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_buf.c -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_utils.c
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_utils.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_utils.c > CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog_utils.c -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.s
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj: CMakeFiles/CMake-Template.dir/flags.make
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj: /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog.c
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj: CMakeFiles/CMake-Template.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building C object CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj -MF CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj.d -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj -c /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog.c
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing C source to CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.i"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog.c > CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.i
+
+CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling C source to assembly CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.s"
+	/usr/bin/arm-none-eabi-gcc -fdata-sections -ffunction-sections --specs=nano.specs -Wl,--gc-sections $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/src/elog.c -o CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.s
+
 # Object files for target CMake-Template
 CMake__Template_OBJECTS = \
 "CMakeFiles/CMake-Template.dir/Application/Src/main.c.obj" \
+"CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj" \
+"CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj" \
+"CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj" \
+"CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj" \
 "CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj" \
 "CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj" \
+"CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj" \
+"CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj" \
 "CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj" \
 "CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj" \
 "CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj" \
@@ -639,14 +911,33 @@ CMake__Template_OBJECTS = \
 "CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj" \
 "CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj" \
 "CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj" \
-"CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj"
+"CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj" \
+"CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj"
 
 # External object files for target CMake-Template
 CMake__Template_EXTERNAL_OBJECTS =
 
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Application/Src/main.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Core/startup_stm32f407xx.s.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Core/system_stm32f4xx.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c.obj
@@ -682,9 +973,22 @@ CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/S
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_usart.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj
+CMake-Template.elf: CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/build.make
 CMake-Template.elf: CMakeFiles/CMake-Template.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Linking C executable CMake-Template.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/wang/RTOS_Test/RTOS_Test1/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Linking C executable CMake-Template.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/CMake-Template.dir/link.txt --verbose=$(VERBOSE)
 	arm-none-eabi-size /home/wang/RTOS_Test/RTOS_Test1/build/CMake-Template.elf
 	arm-none-eabi-objcopy -O ihex /home/wang/RTOS_Test/RTOS_Test1/build/CMake-Template.elf CMake-Template.hex

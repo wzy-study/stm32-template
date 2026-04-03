@@ -5,13 +5,13 @@
 # compile C with /usr/bin/arm-none-eabi-gcc
 ASM_DEFINES = -DSTM32F407xx -DUSE_HAL_DRIVER
 
-ASM_INCLUDES = -I/home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Application/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Core/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+ASM_INCLUDES = -I/home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Application/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Core/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/inc
 
 ASM_FLAGS = -g -mthumb -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wpedantic -Wno-unused-parameter
 
 C_DEFINES = -DSTM32F407xx -DUSE_HAL_DRIVER
 
-C_INCLUDES = -I/home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Application/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Core/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+C_INCLUDES = -I/home/wang/RTOS_Test/RTOS_Test1/BSP_driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Application/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Core/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Device/ST/STM32F4xx/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/CMSIS/Include -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc -I/home/wang/RTOS_Test/RTOS_Test1/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS -I/home/wang/RTOS_Test/RTOS_Test1/OpenCore/easylogger/inc
 
-C_FLAGS =  -g -O0 -g -std=gnu11 -mthumb -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wpedantic -Wno-unused-parameter
+C_FLAGS =  -g -O0 -I/usr/include/newlib -I/usr/include/newlib/sys -I/usr/include/newlib/machine -g -std=gnu11 -mthumb -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -Wall -Wpedantic -Wno-unused-parameter
 

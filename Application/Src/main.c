@@ -21,7 +21,18 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include <string.h>
+#include <stdio.h>
+#include "FreeRTOS.h"
+#include "task.h"
+#include "queue.h"
+#include "timers.h"
+#include "semphr.h"
+#include "event_groups.h"
+#include "FreeRTOSConfig.h"
+#include "freertos_task.h"
+#include "usart.h"
+#include "elog.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -76,14 +87,15 @@ int main(void)
 
   /* Configure the system clock */
   SystemClock_Config();
-
   /* USER CODE BEGIN SysInit */
-
   /* USER CODE END SysInit */
-
+  // printf("你好\n");
+  apptaskCreate();
+  vTaskStartScheduler();
   /* Initialize all configured peripherals */
 
   /* USER CODE BEGIN 2 */
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -96,8 +108,7 @@ int main(void)
   }
   /* USER CODE END 3 */
 }
-
-/**
+ /**
   * @brief System Clock Configuration
   * @retval None
   */

@@ -1,0 +1,15 @@
+CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj: \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/stream_buffer.c \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stdint.h \
+ /usr/include/newlib/sys/string.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/FreeRTOS.h \
+ /usr/lib/gcc/arm-none-eabi/13.2.1/include/stddef.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/FreeRTOSConfig.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/projdefs.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/portable.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/deprecated_definitions.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/portmacro.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/mpu_wrappers.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/task.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/list.h \
+ /home/wang/RTOS_Test/RTOS_Test1/OpenCore/FreeRTOS/Source/include/stream_buffer.h

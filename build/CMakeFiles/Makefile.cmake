@@ -15,6 +15,8 @@ set(CMAKE_MAKEFILE_DEPENDS
   "/home/wang/RTOS_Test/RTOS_Test1/cmake/IncludePath.cmake"
   "/home/wang/RTOS_Test/RTOS_Test1/cmake/STM32F407xx_HAL_PARA.cmake"
   "/home/wang/RTOS_Test/RTOS_Test1/cmake/SourceList.cmake"
+  "/home/wang/RTOS_Test/RTOS_Test1/cmake/easylogger.cmake"
+  "/home/wang/RTOS_Test/RTOS_Test1/cmake/freeRTOS.cmake"
   "/home/wang/RTOS_Test/RTOS_Test1/cmake/gcc-arm-none-eabi.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeASMInformation.cmake"
   "/usr/share/cmake-3.28/Modules/CMakeCInformation.cmake"

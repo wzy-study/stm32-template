@@ -129,6 +129,30 @@ CMake-Template/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/build
 .PHONY : CMake-Template/fast
 
+Application/Src/freertos_task.obj: Application/Src/freertos_task.c.obj
+.PHONY : Application/Src/freertos_task.obj
+
+# target to build an object file
+Application/Src/freertos_task.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.obj
+.PHONY : Application/Src/freertos_task.c.obj
+
+Application/Src/freertos_task.i: Application/Src/freertos_task.c.i
+.PHONY : Application/Src/freertos_task.i
+
+# target to preprocess a source file
+Application/Src/freertos_task.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.i
+.PHONY : Application/Src/freertos_task.c.i
+
+Application/Src/freertos_task.s: Application/Src/freertos_task.c.s
+.PHONY : Application/Src/freertos_task.s
+
+# target to generate assembly for a file
+Application/Src/freertos_task.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Application/Src/freertos_task.c.s
+.PHONY : Application/Src/freertos_task.c.s
+
 Application/Src/main.obj: Application/Src/main.c.obj
 .PHONY : Application/Src/main.obj
 
@@ -153,6 +177,102 @@ Application/Src/main.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Application/Src/main.c.s
 .PHONY : Application/Src/main.c.s
 
+BSP_driver/Src/bsp_easylog.obj: BSP_driver/Src/bsp_easylog.c.obj
+.PHONY : BSP_driver/Src/bsp_easylog.obj
+
+# target to build an object file
+BSP_driver/Src/bsp_easylog.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.obj
+.PHONY : BSP_driver/Src/bsp_easylog.c.obj
+
+BSP_driver/Src/bsp_easylog.i: BSP_driver/Src/bsp_easylog.c.i
+.PHONY : BSP_driver/Src/bsp_easylog.i
+
+# target to preprocess a source file
+BSP_driver/Src/bsp_easylog.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.i
+.PHONY : BSP_driver/Src/bsp_easylog.c.i
+
+BSP_driver/Src/bsp_easylog.s: BSP_driver/Src/bsp_easylog.c.s
+.PHONY : BSP_driver/Src/bsp_easylog.s
+
+# target to generate assembly for a file
+BSP_driver/Src/bsp_easylog.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_easylog.c.s
+.PHONY : BSP_driver/Src/bsp_easylog.c.s
+
+BSP_driver/Src/bsp_led.obj: BSP_driver/Src/bsp_led.c.obj
+.PHONY : BSP_driver/Src/bsp_led.obj
+
+# target to build an object file
+BSP_driver/Src/bsp_led.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.obj
+.PHONY : BSP_driver/Src/bsp_led.c.obj
+
+BSP_driver/Src/bsp_led.i: BSP_driver/Src/bsp_led.c.i
+.PHONY : BSP_driver/Src/bsp_led.i
+
+# target to preprocess a source file
+BSP_driver/Src/bsp_led.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.i
+.PHONY : BSP_driver/Src/bsp_led.c.i
+
+BSP_driver/Src/bsp_led.s: BSP_driver/Src/bsp_led.c.s
+.PHONY : BSP_driver/Src/bsp_led.s
+
+# target to generate assembly for a file
+BSP_driver/Src/bsp_led.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/bsp_led.c.s
+.PHONY : BSP_driver/Src/bsp_led.c.s
+
+BSP_driver/Src/syscalls.obj: BSP_driver/Src/syscalls.c.obj
+.PHONY : BSP_driver/Src/syscalls.obj
+
+# target to build an object file
+BSP_driver/Src/syscalls.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.obj
+.PHONY : BSP_driver/Src/syscalls.c.obj
+
+BSP_driver/Src/syscalls.i: BSP_driver/Src/syscalls.c.i
+.PHONY : BSP_driver/Src/syscalls.i
+
+# target to preprocess a source file
+BSP_driver/Src/syscalls.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.i
+.PHONY : BSP_driver/Src/syscalls.c.i
+
+BSP_driver/Src/syscalls.s: BSP_driver/Src/syscalls.c.s
+.PHONY : BSP_driver/Src/syscalls.s
+
+# target to generate assembly for a file
+BSP_driver/Src/syscalls.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/BSP_driver/Src/syscalls.c.s
+.PHONY : BSP_driver/Src/syscalls.c.s
+
+Core/Src/gpio.obj: Core/Src/gpio.c.obj
+.PHONY : Core/Src/gpio.obj
+
+# target to build an object file
+Core/Src/gpio.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.obj
+.PHONY : Core/Src/gpio.c.obj
+
+Core/Src/gpio.i: Core/Src/gpio.c.i
+.PHONY : Core/Src/gpio.i
+
+# target to preprocess a source file
+Core/Src/gpio.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.i
+.PHONY : Core/Src/gpio.c.i
+
+Core/Src/gpio.s: Core/Src/gpio.c.s
+.PHONY : Core/Src/gpio.s
+
+# target to generate assembly for a file
+Core/Src/gpio.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/gpio.c.s
+.PHONY : Core/Src/gpio.c.s
+
 Core/Src/stm32f4xx_it.obj: Core/Src/stm32f4xx_it.c.obj
 .PHONY : Core/Src/stm32f4xx_it.obj
 
@@ -176,6 +296,30 @@ Core/Src/stm32f4xx_it.s: Core/Src/stm32f4xx_it.c.s
 Core/Src/stm32f4xx_it.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/stm32f4xx_it.c.s
 .PHONY : Core/Src/stm32f4xx_it.c.s
+
+Core/Src/usart.obj: Core/Src/usart.c.obj
+.PHONY : Core/Src/usart.obj
+
+# target to build an object file
+Core/Src/usart.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/usart.c.obj
+.PHONY : Core/Src/usart.c.obj
+
+Core/Src/usart.i: Core/Src/usart.c.i
+.PHONY : Core/Src/usart.i
+
+# target to preprocess a source file
+Core/Src/usart.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/usart.c.i
+.PHONY : Core/Src/usart.c.i
+
+Core/Src/usart.s: Core/Src/usart.c.s
+.PHONY : Core/Src/usart.s
+
+# target to generate assembly for a file
+Core/Src/usart.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Core/Src/usart.c.s
+.PHONY : Core/Src/usart.c.s
 
 Core/startup_stm32f407xx.obj: Core/startup_stm32f407xx.s.obj
 .PHONY : Core/startup_stm32f407xx.obj
@@ -1025,6 +1169,318 @@ Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.s
 .PHONY : Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.c.s
 
+OpenCore/FreeRTOS/Source/event_groups.obj: OpenCore/FreeRTOS/Source/event_groups.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/event_groups.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.c.obj
+
+OpenCore/FreeRTOS/Source/event_groups.i: OpenCore/FreeRTOS/Source/event_groups.c.i
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/event_groups.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.i
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.c.i
+
+OpenCore/FreeRTOS/Source/event_groups.s: OpenCore/FreeRTOS/Source/event_groups.c.s
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/event_groups.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/event_groups.c.s
+.PHONY : OpenCore/FreeRTOS/Source/event_groups.c.s
+
+OpenCore/FreeRTOS/Source/list.obj: OpenCore/FreeRTOS/Source/list.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/list.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/list.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/list.c.obj
+
+OpenCore/FreeRTOS/Source/list.i: OpenCore/FreeRTOS/Source/list.c.i
+.PHONY : OpenCore/FreeRTOS/Source/list.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/list.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.i
+.PHONY : OpenCore/FreeRTOS/Source/list.c.i
+
+OpenCore/FreeRTOS/Source/list.s: OpenCore/FreeRTOS/Source/list.c.s
+.PHONY : OpenCore/FreeRTOS/Source/list.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/list.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/list.c.s
+.PHONY : OpenCore/FreeRTOS/Source/list.c.s
+
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.obj: OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.i: OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.i
+
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.s: OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s
+.PHONY : OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.s
+
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.obj: OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.i: OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.i
+
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.s: OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s
+.PHONY : OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.c.s
+
+OpenCore/FreeRTOS/Source/queue.obj: OpenCore/FreeRTOS/Source/queue.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/queue.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/queue.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/queue.c.obj
+
+OpenCore/FreeRTOS/Source/queue.i: OpenCore/FreeRTOS/Source/queue.c.i
+.PHONY : OpenCore/FreeRTOS/Source/queue.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/queue.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.i
+.PHONY : OpenCore/FreeRTOS/Source/queue.c.i
+
+OpenCore/FreeRTOS/Source/queue.s: OpenCore/FreeRTOS/Source/queue.c.s
+.PHONY : OpenCore/FreeRTOS/Source/queue.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/queue.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/queue.c.s
+.PHONY : OpenCore/FreeRTOS/Source/queue.c.s
+
+OpenCore/FreeRTOS/Source/stream_buffer.obj: OpenCore/FreeRTOS/Source/stream_buffer.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/stream_buffer.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.c.obj
+
+OpenCore/FreeRTOS/Source/stream_buffer.i: OpenCore/FreeRTOS/Source/stream_buffer.c.i
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/stream_buffer.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.i
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.c.i
+
+OpenCore/FreeRTOS/Source/stream_buffer.s: OpenCore/FreeRTOS/Source/stream_buffer.c.s
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/stream_buffer.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/stream_buffer.c.s
+.PHONY : OpenCore/FreeRTOS/Source/stream_buffer.c.s
+
+OpenCore/FreeRTOS/Source/tasks.obj: OpenCore/FreeRTOS/Source/tasks.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/tasks.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/tasks.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/tasks.c.obj
+
+OpenCore/FreeRTOS/Source/tasks.i: OpenCore/FreeRTOS/Source/tasks.c.i
+.PHONY : OpenCore/FreeRTOS/Source/tasks.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/tasks.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.i
+.PHONY : OpenCore/FreeRTOS/Source/tasks.c.i
+
+OpenCore/FreeRTOS/Source/tasks.s: OpenCore/FreeRTOS/Source/tasks.c.s
+.PHONY : OpenCore/FreeRTOS/Source/tasks.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/tasks.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/tasks.c.s
+.PHONY : OpenCore/FreeRTOS/Source/tasks.c.s
+
+OpenCore/FreeRTOS/Source/timers.obj: OpenCore/FreeRTOS/Source/timers.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/timers.obj
+
+# target to build an object file
+OpenCore/FreeRTOS/Source/timers.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.obj
+.PHONY : OpenCore/FreeRTOS/Source/timers.c.obj
+
+OpenCore/FreeRTOS/Source/timers.i: OpenCore/FreeRTOS/Source/timers.c.i
+.PHONY : OpenCore/FreeRTOS/Source/timers.i
+
+# target to preprocess a source file
+OpenCore/FreeRTOS/Source/timers.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.i
+.PHONY : OpenCore/FreeRTOS/Source/timers.c.i
+
+OpenCore/FreeRTOS/Source/timers.s: OpenCore/FreeRTOS/Source/timers.c.s
+.PHONY : OpenCore/FreeRTOS/Source/timers.s
+
+# target to generate assembly for a file
+OpenCore/FreeRTOS/Source/timers.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/FreeRTOS/Source/timers.c.s
+.PHONY : OpenCore/FreeRTOS/Source/timers.c.s
+
+OpenCore/easylogger/port/elog_port.obj: OpenCore/easylogger/port/elog_port.c.obj
+.PHONY : OpenCore/easylogger/port/elog_port.obj
+
+# target to build an object file
+OpenCore/easylogger/port/elog_port.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.obj
+.PHONY : OpenCore/easylogger/port/elog_port.c.obj
+
+OpenCore/easylogger/port/elog_port.i: OpenCore/easylogger/port/elog_port.c.i
+.PHONY : OpenCore/easylogger/port/elog_port.i
+
+# target to preprocess a source file
+OpenCore/easylogger/port/elog_port.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.i
+.PHONY : OpenCore/easylogger/port/elog_port.c.i
+
+OpenCore/easylogger/port/elog_port.s: OpenCore/easylogger/port/elog_port.c.s
+.PHONY : OpenCore/easylogger/port/elog_port.s
+
+# target to generate assembly for a file
+OpenCore/easylogger/port/elog_port.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/port/elog_port.c.s
+.PHONY : OpenCore/easylogger/port/elog_port.c.s
+
+OpenCore/easylogger/src/elog.obj: OpenCore/easylogger/src/elog.c.obj
+.PHONY : OpenCore/easylogger/src/elog.obj
+
+# target to build an object file
+OpenCore/easylogger/src/elog.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.obj
+.PHONY : OpenCore/easylogger/src/elog.c.obj
+
+OpenCore/easylogger/src/elog.i: OpenCore/easylogger/src/elog.c.i
+.PHONY : OpenCore/easylogger/src/elog.i
+
+# target to preprocess a source file
+OpenCore/easylogger/src/elog.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.i
+.PHONY : OpenCore/easylogger/src/elog.c.i
+
+OpenCore/easylogger/src/elog.s: OpenCore/easylogger/src/elog.c.s
+.PHONY : OpenCore/easylogger/src/elog.s
+
+# target to generate assembly for a file
+OpenCore/easylogger/src/elog.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog.c.s
+.PHONY : OpenCore/easylogger/src/elog.c.s
+
+OpenCore/easylogger/src/elog_async.obj: OpenCore/easylogger/src/elog_async.c.obj
+.PHONY : OpenCore/easylogger/src/elog_async.obj
+
+# target to build an object file
+OpenCore/easylogger/src/elog_async.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.obj
+.PHONY : OpenCore/easylogger/src/elog_async.c.obj
+
+OpenCore/easylogger/src/elog_async.i: OpenCore/easylogger/src/elog_async.c.i
+.PHONY : OpenCore/easylogger/src/elog_async.i
+
+# target to preprocess a source file
+OpenCore/easylogger/src/elog_async.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.i
+.PHONY : OpenCore/easylogger/src/elog_async.c.i
+
+OpenCore/easylogger/src/elog_async.s: OpenCore/easylogger/src/elog_async.c.s
+.PHONY : OpenCore/easylogger/src/elog_async.s
+
+# target to generate assembly for a file
+OpenCore/easylogger/src/elog_async.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_async.c.s
+.PHONY : OpenCore/easylogger/src/elog_async.c.s
+
+OpenCore/easylogger/src/elog_buf.obj: OpenCore/easylogger/src/elog_buf.c.obj
+.PHONY : OpenCore/easylogger/src/elog_buf.obj
+
+# target to build an object file
+OpenCore/easylogger/src/elog_buf.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.obj
+.PHONY : OpenCore/easylogger/src/elog_buf.c.obj
+
+OpenCore/easylogger/src/elog_buf.i: OpenCore/easylogger/src/elog_buf.c.i
+.PHONY : OpenCore/easylogger/src/elog_buf.i
+
+# target to preprocess a source file
+OpenCore/easylogger/src/elog_buf.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.i
+.PHONY : OpenCore/easylogger/src/elog_buf.c.i
+
+OpenCore/easylogger/src/elog_buf.s: OpenCore/easylogger/src/elog_buf.c.s
+.PHONY : OpenCore/easylogger/src/elog_buf.s
+
+# target to generate assembly for a file
+OpenCore/easylogger/src/elog_buf.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_buf.c.s
+.PHONY : OpenCore/easylogger/src/elog_buf.c.s
+
+OpenCore/easylogger/src/elog_utils.obj: OpenCore/easylogger/src/elog_utils.c.obj
+.PHONY : OpenCore/easylogger/src/elog_utils.obj
+
+# target to build an object file
+OpenCore/easylogger/src/elog_utils.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.obj
+.PHONY : OpenCore/easylogger/src/elog_utils.c.obj
+
+OpenCore/easylogger/src/elog_utils.i: OpenCore/easylogger/src/elog_utils.c.i
+.PHONY : OpenCore/easylogger/src/elog_utils.i
+
+# target to preprocess a source file
+OpenCore/easylogger/src/elog_utils.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.i
+.PHONY : OpenCore/easylogger/src/elog_utils.c.i
+
+OpenCore/easylogger/src/elog_utils.s: OpenCore/easylogger/src/elog_utils.c.s
+.PHONY : OpenCore/easylogger/src/elog_utils.s
+
+# target to generate assembly for a file
+OpenCore/easylogger/src/elog_utils.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/CMake-Template.dir/build.make CMakeFiles/CMake-Template.dir/OpenCore/easylogger/src/elog_utils.c.s
+.PHONY : OpenCore/easylogger/src/elog_utils.c.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -1034,12 +1490,30 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... CMake-Template"
+	@echo "... Application/Src/freertos_task.obj"
+	@echo "... Application/Src/freertos_task.i"
+	@echo "... Application/Src/freertos_task.s"
 	@echo "... Application/Src/main.obj"
 	@echo "... Application/Src/main.i"
 	@echo "... Application/Src/main.s"
+	@echo "... BSP_driver/Src/bsp_easylog.obj"
+	@echo "... BSP_driver/Src/bsp_easylog.i"
+	@echo "... BSP_driver/Src/bsp_easylog.s"
+	@echo "... BSP_driver/Src/bsp_led.obj"
+	@echo "... BSP_driver/Src/bsp_led.i"
+	@echo "... BSP_driver/Src/bsp_led.s"
+	@echo "... BSP_driver/Src/syscalls.obj"
+	@echo "... BSP_driver/Src/syscalls.i"
+	@echo "... BSP_driver/Src/syscalls.s"
+	@echo "... Core/Src/gpio.obj"
+	@echo "... Core/Src/gpio.i"
+	@echo "... Core/Src/gpio.s"
 	@echo "... Core/Src/stm32f4xx_it.obj"
 	@echo "... Core/Src/stm32f4xx_it.i"
 	@echo "... Core/Src/stm32f4xx_it.s"
+	@echo "... Core/Src/usart.obj"
+	@echo "... Core/Src/usart.i"
+	@echo "... Core/Src/usart.s"
 	@echo "... Core/startup_stm32f407xx.obj"
 	@echo "... Core/system_stm32f4xx.obj"
 	@echo "... Core/system_stm32f4xx.i"
@@ -1146,6 +1620,45 @@ help:
 	@echo "... Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.obj"
 	@echo "... Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.i"
 	@echo "... Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_wwdg.s"
+	@echo "... OpenCore/FreeRTOS/Source/event_groups.obj"
+	@echo "... OpenCore/FreeRTOS/Source/event_groups.i"
+	@echo "... OpenCore/FreeRTOS/Source/event_groups.s"
+	@echo "... OpenCore/FreeRTOS/Source/list.obj"
+	@echo "... OpenCore/FreeRTOS/Source/list.i"
+	@echo "... OpenCore/FreeRTOS/Source/list.s"
+	@echo "... OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.obj"
+	@echo "... OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.i"
+	@echo "... OpenCore/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.s"
+	@echo "... OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.obj"
+	@echo "... OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.i"
+	@echo "... OpenCore/FreeRTOS/Source/portable/MemMang/heap_4.s"
+	@echo "... OpenCore/FreeRTOS/Source/queue.obj"
+	@echo "... OpenCore/FreeRTOS/Source/queue.i"
+	@echo "... OpenCore/FreeRTOS/Source/queue.s"
+	@echo "... OpenCore/FreeRTOS/Source/stream_buffer.obj"
+	@echo "... OpenCore/FreeRTOS/Source/stream_buffer.i"
+	@echo "... OpenCore/FreeRTOS/Source/stream_buffer.s"
+	@echo "... OpenCore/FreeRTOS/Source/tasks.obj"
+	@echo "... OpenCore/FreeRTOS/Source/tasks.i"
+	@echo "... OpenCore/FreeRTOS/Source/tasks.s"
+	@echo "... OpenCore/FreeRTOS/Source/timers.obj"
+	@echo "... OpenCore/FreeRTOS/Source/timers.i"
+	@echo "... OpenCore/FreeRTOS/Source/timers.s"
+	@echo "... OpenCore/easylogger/port/elog_port.obj"
+	@echo "... OpenCore/easylogger/port/elog_port.i"
+	@echo "... OpenCore/easylogger/port/elog_port.s"
+	@echo "... OpenCore/easylogger/src/elog.obj"
+	@echo "... OpenCore/easylogger/src/elog.i"
+	@echo "... OpenCore/easylogger/src/elog.s"
+	@echo "... OpenCore/easylogger/src/elog_async.obj"
+	@echo "... OpenCore/easylogger/src/elog_async.i"
+	@echo "... OpenCore/easylogger/src/elog_async.s"
+	@echo "... OpenCore/easylogger/src/elog_buf.obj"
+	@echo "... OpenCore/easylogger/src/elog_buf.i"
+	@echo "... OpenCore/easylogger/src/elog_buf.s"
+	@echo "... OpenCore/easylogger/src/elog_utils.obj"
+	@echo "... OpenCore/easylogger/src/elog_utils.i"
+	@echo "... OpenCore/easylogger/src/elog_utils.s"
 .PHONY : help
 
 

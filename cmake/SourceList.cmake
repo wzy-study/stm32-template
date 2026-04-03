@@ -1,7 +1,13 @@
 set(source_list ${source_list}
     ${PROJ_PATH}/Application/Src/main.c
+    ${PROJ_PATH}/Application/Src/freertos_task.c
+    ${PROJ_PATH}/BSP_driver/Src/syscalls.c
+    ${PROJ_PATH}/BSP_driver/Src/bsp_led.c
+    ${PROJ_PATH}/BSP_driver/Src/bsp_easylog.c
     ${PROJ_PATH}/Core/startup_stm32f407xx.s
     ${PROJ_PATH}/Core/Src/stm32f4xx_it.c
+    ${PROJ_PATH}/Core/Src/usart.c
+    ${PROJ_PATH}/Core/Src/gpio.c
     ${PROJ_PATH}/Core/system_stm32f4xx.c
     ${PROJ_PATH}/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc_ex.c
     ${PROJ_PATH}/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_adc.c 
